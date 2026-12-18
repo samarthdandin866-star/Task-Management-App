@@ -26,7 +26,7 @@ HTML forms → Python validation → SQLite INSERT, SELECT, UPDATE and DELETE. T
 5. Delete the task after confirming the action and review dashboard counters.
 
 ## Tests
-Run `python -m unittest test_app -v`. Four integration tests cover initial sample data, CRUD, status toggling, filters and validation.
+Run `python -m unittest test_app -v`. Five integration tests cover initial sample data, CRUD, status toggling, filters and validation.
 
 ## Limitations
 Local single-user prototype. Future work could include accounts, reminders, recurring tasks, calendar integration and shared projects.
